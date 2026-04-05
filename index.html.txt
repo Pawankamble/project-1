@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birrieria Patinos Ocotlan | Authentic Mexican Birria</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#fff;
+color:#333;
+}
+
+header{
+background:#8B0000;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+background:#111;
+padding:12px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover;
+height:500px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:48px;
+background:rgba(0,0,0,0.6);
+padding:20px;
+}
+
+.container{
+padding:60px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:32px;
+margin-bottom:30px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.menu-item{
+background:#f5f5f5;
+padding:20px;
+border-radius:10px;
+}
+
+.menu-item h3{
+margin-top:0;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.review{
+background:#f9f9f9;
+padding:20px;
+margin-bottom:20px;
+border-left:5px solid #8B0000;
+}
+
+.contact{
+background:#111;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+button{
+background:#8B0000;
+color:white;
+padding:12px 20px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#000;
+color:white;
+text-align:center;
+padding:15px;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Birrieria Patinos Ocotlan</h1>
+<p>Authentic Mexican Birria in Chicago</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Chicago’s Favorite Birria Tacos</h1>
+</section>
+
+<section id="about" class="container">
+<h2 class="section-title">About Us</h2>
+
+<p>
+Birrieria Patinos Ocotlan is a beloved Mexican restaurant in Chicago serving
+traditional birria recipes inspired by Ocotlán, Mexico.
+</p>
+
+<p>
+Our slow-cooked birria, flavorful consomé, and handmade tacos have made us a
+favorite among locals and visitors looking for authentic Mexican street food.
+</p>
+
+</section>
+
+<section id="menu" class="container">
+
+<h2 class="section-title">Popular Menu</h2>
+
+<div class="menu-grid">
+
+<div class="menu-item">
+<h3>Tacos De Birria</h3>
+<p>Slow cooked beef tacos served with dipping consomé.</p>
+</div>
+
+<div class="menu-item">
+<h3>Tacos De Cabeza</h3>
+<p>Traditional head meat tacos with onions and cilantro.</p>
+</div>
+
+<div class="menu-item">
+<h3>Birria Taco</h3>
+<p>Classic taco with tender birria meat.</p>
+</div>
+
+<div class="menu-item">
+<h3>Consomé</h3>
+<p>Rich birria broth served hot.</p>
+</div>
+
+<div class="menu-item">
+<h3>Horchata</h3>
+<p>Sweet traditional rice drink.</p>
+</div>
+
+<div class="menu-item">
+<h3>Mangonada</h3>
+<p>Refreshing mango drink with chili.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery" class="container">
+
+<h2 class="section-title">Food Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1617196034183-421b4917c92d">
+<img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b">
+<img src="https://images.unsplash.com/photo-1600891963936-c5c1b23c90d7">
+<img src="https://images.unsplash.com/photo-1600891964092-4316c288032e">
+
+</div>
+
+</section>
+
+<section id="reviews" class="container">
+
+<h2 class="section-title">Customer Reviews</h2>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐
+"Excellent food! The tacos are delicious and the consomé is amazing."
+</div>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐
+"Tacos are very tasty and the salsa is perfectly spicy."
+</div>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐
+"A great place for authentic Mexican food."
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Visit Us</h2>
+
+<p>
+3813 W 26th St<br>
+Chicago, IL 60623
+</p>
+
+<p>Phone: +1 773-277-4116</p>
+
+<button onclick="window.open('https://maps.google.com')">
+Get Directions
+</button>
+
+</section>
+
+<footer>
+
+© 2026 Birrieria Patinos Ocotlan
+All Rights Reserved
+
+</footer>
+
+</body>
+</html>
